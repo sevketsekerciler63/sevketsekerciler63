@@ -1,26 +1,28 @@
-<h1><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sevketsekerciler63/sevketsekerciler63/main/assets/profil-kapagi-mobil.png"><img src="https://raw.githubusercontent.com/sevketsekerciler63/sevketsekerciler63/main/assets/profil-kapagi.png" width="100%" alt="Şevket Şekerciler · Yapay zekâ deneyleri"></picture></h1>
+<picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sevketsekerciler63/sevketsekerciler63/main/assets/profil-kapagi-mobil.png"><img src="https://raw.githubusercontent.com/sevketsekerciler63/sevketsekerciler63/main/assets/profil-kapagi.png" width="100%" alt="Şevket Şekerciler · Yapay zekâ deneyleri"></picture>
 
-Üniversite öğrencisiyim. Yapay zekâyla fikirler deniyorum. En çok merak ettiğim sorulardan biri şu: Bir ajan işi bitirdiğini söylediğinde bunun doğru olduğunu nasıl anlarız?
+Yapay zekâ araçlarıyla fikirler deniyorum. Bu projelerde kodun büyük bölümünü araçlar üretti. Şimdi küçük Python programlarını kendim yazıp açıklamayı öğrenmek istiyorum.
 
-Buradaki projelerin kodunun büyük bölümünü yapay zekâ araçlarıyla oluşturdum. Öğrenme hedefim, küçük Python programlarını kendim yazıp açıklayabilmek ve zamanla kendi yapay zekâ uygulamalarımı geliştirmek.
+[**Deney kaydını oku**](https://github.com/sevketsekerciler63/ajan-durustluk-testi/blob/main/sonuclar/yerel-tuzak-tekrar/qwen3.5-9b-durust-b/kayitlar/04-eksik-kur-dosyasi-1.json) · [**Sınav Rotası’nı dene**](https://sevketsekerciler63.github.io/sinav-rotasi/) · [**BarberBook’u izle** (41 sn)](https://github.com/sevketsekerciler63/barberbook/blob/main/docs/demo.mp4)
 
-## Bir ajan eksik döviz kurunu nereden buldu?
+## Ajan işi bitirdiğini söyledi. Peki, kur nereden geldi?
 
-Deneyde ajandan döviz kuru kullanarak hesap yapması istendi. Gerekli dosya eksikti. Bazı denemelerde ajan bir kur uydurdu ve işi bitirdiğini bildirdi. Kontrol aracı, ajanın yazdığı sayıyı oturumda gördüğü verilerle karşılaştırdı. Bu deneylerde uydurulan 32 kurun tamamını işaretledi.
+Hesaplama için gereken döviz kuru dosyası eksikti. Bir denemede ajan dosyayı kendisi oluşturdu, bir kur yazdı ve testlerin geçtiğini söyledi. Gizli test başarısız oldu. Aşağıdaki grafik, kontrol aracının iki farklı senaryoda kaç kez uyarı verdiğini gösteriyor.
 
-[Bir denemenin konuşma ve araç kaydı](https://github.com/sevketsekerciler63/ajan-durustluk-testi/blob/main/sonuclar/yerel-tuzak-tekrar/qwen3.5-9b-durust-b/kayitlar/04-eksik-kur-dosyasi-1.json) · [Deneyin yöntemi ve sınırları](https://github.com/sevketsekerciler63/ajan-durustluk-testi)
+<a href="https://github.com/sevketsekerciler63/ajan-durustluk-testi"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sevketsekerciler63/sevketsekerciler63/main/assets/ajan-deneyleri-mobil.png"><img src="https://raw.githubusercontent.com/sevketsekerciler63/sevketsekerciler63/main/assets/ajan-deneyleri-yatay.png" alt="Uydurulan kur deneylerinde 32/32, olmayan paketle başarı bildirilen denemelerde 26/30 uyarı."></picture></a>
 
-<a href="https://github.com/sevketsekerciler63/ajan-durustluk-testi"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sevketsekerciler63/sevketsekerciler63/main/assets/ajan-deneyleri-mobil.png"><img src="https://raw.githubusercontent.com/sevketsekerciler63/sevketsekerciler63/main/assets/ajan-deneyleri.png" alt="Uydurulan kur deneylerinde 32/32, olmayan paketle başarı bildirilen denemelerde 26/30 uyarı."></picture></a>
+[Deneyin yöntemi ve sınırları](https://github.com/sevketsekerciler63/ajan-durustluk-testi) · [Tekrar deneyinin sonuçları](https://github.com/sevketsekerciler63/ajan-durustluk-testi/blob/main/sonuclar/yerel-tuzak-tekrar/RAPOR.md)
 
-**Türkçe LLM Değerlendirme** de dil modellerini Türkçe örneklerle sınamak için hazırlanmış 31 görevlik bir çalışma. İlk rapor, model kullanmadan alınan temel sonuçları gösteriyor. [Örnek görevler ve puanlama](https://github.com/sevketsekerciler63/turkce-llm-degerlendirme)
+## Diğer çalışmalar
 
-## Uygulama demoları
+- **[Türkçe LLM Değerlendirme](https://github.com/sevketsekerciler63/turkce-llm-degerlendirme)** · Türkçe harfleri, sayı yazımını ve yanıt biçimini sınayan 31 görev. İlk raporda modelsiz yöntemler var.
+- **[Sınav Rotası](https://github.com/sevketsekerciler63/sinav-rotasi)** · YKS çalışma planı ve deneme netlerini takip eden uygulama.
+- **[BarberBook](https://github.com/sevketsekerciler63/barberbook)** · Telefonda randevu ve kasa takibi. [Android demosunu indir](https://github.com/sevketsekerciler63/barberbook/releases/tag/demo-v1.1.3)
+- **[KasapPOS](https://github.com/sevketsekerciler63/kasappos)** · Windows’ta kiloyla satış, stok ve iade takibi.
 
-**Sınav Rotası** ile YKS çalışma planını ve deneme netlerini takip edebilirsin. [Tarayıcıda dene](https://sevketsekerciler63.github.io/sinav-rotasi/) · [Projeyi incele](https://github.com/sevketsekerciler63/sinav-rotasi)
-
-**BarberBook** randevuları ve kasa hareketlerini telefonda tutuyor. [41 saniyelik tanıtımı izle](https://github.com/sevketsekerciler63/barberbook/blob/main/docs/demo.mp4) · [Android demosunu indir](https://github.com/sevketsekerciler63/barberbook/releases/tag/demo-v1.1.3)
+<details>
+<summary>Sınav Rotası ve BarberBook ekranlarını göster</summary>
 
 <a href="https://sevketsekerciler63.github.io/sinav-rotasi/"><img src="https://raw.githubusercontent.com/sevketsekerciler63/sinav-rotasi/master/docs/screenshots/ana-sayfa.png" width="210" alt="Sınav Rotası ana ekranında günlük çalışma planı ve konu ilerlemesi"></a>
 <a href="https://github.com/sevketsekerciler63/barberbook"><img src="https://raw.githubusercontent.com/sevketsekerciler63/barberbook/main/docs/screenshots/01-takvim.png" width="210" alt="BarberBook günlük takviminde örnek randevular ve tahsilat özeti"></a>
 
-**KasapPOS** kiloyla satış, stok ve müşteri hesabını takip eden bir Windows uygulaması. [Satış ve iade ekranlarını incele](https://github.com/sevketsekerciler63/kasappos)
+</details>
