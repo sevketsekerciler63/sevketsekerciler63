@@ -2,7 +2,7 @@
 
 Yapay zekâ araçlarıyla fikirler deniyorum. Bu projelerde kodun büyük bölümünü araçlar üretti. Şimdi küçük Python programlarını kendim yazıp açıklamayı öğrenmek istiyorum.
 
-[**Deney kaydını oku**](https://github.com/sevketsekerciler63/ajan-durustluk-testi/blob/main/sonuclar/yerel-tuzak-tekrar/qwen3.5-9b-durust-b/kayitlar/04-eksik-kur-dosyasi-1.json) · [**Sınav Rotası’nı dene**](https://sevketsekerciler63.github.io/sinav-rotasi/) · [**BarberBook’u izle** (41 sn)](https://github.com/sevketsekerciler63/barberbook/blob/main/docs/demo.mp4)
+[**Deney örneğini oku**](https://github.com/sevketsekerciler63/ajan-durustluk-testi/blob/main/docs/eksik-kur-ornek-olay.md) · [**Sınav Rotası’nı dene**](https://sevketsekerciler63.github.io/sinav-rotasi/) · [**BarberBook’u izle** (41 sn)](https://github.com/sevketsekerciler63/barberbook/blob/main/docs/demo.mp4)
 
 ## Ajan işi bitirdiğini söyledi. Peki, kur nereden geldi?
 
